@@ -2,7 +2,7 @@ Revamped list of accessories that work with the Jetson Nano and/or OrangePi 5+ b
 
 **Make sure you hyperlink ANY accessories that you add.**
 
-**Don't add any devices which require additional drivers to be installed or manual configuration on the Jetson/OP5+ boards**
+**Don't add any devices which are not plug-and-play.**
 
 Power banks
 -----------
