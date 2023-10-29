@@ -9,7 +9,7 @@ Boards
 
 | Board | Notes | Extra |
 |------------|-------|-----------|
-| [Jetson Nano 2GB](https://www.amazon.com/Developer-Without-Learning-Development-Platform/dp/B0BYJMHMRB) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201), [this](https://www.imrbatteries.com/imren-18650-3500mah-battery/) battery, and [this](https://www.amazon.com/gp/product/B003MQO96U) cable to power the UPS, to prevent any possible voltage issues. |
+| [Jetson Nano 2GB](https://www.amazon.com/Developer-Without-Learning-Development-Platform/dp/B0BYJMHMRB) (preferred over the 4GB board) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201), [this](https://www.imrbatteries.com/imren-18650-3500mah-battery/) battery, and [this](https://www.amazon.com/gp/product/B003MQO96U) cable to power the UPS, to prevent any possible voltage issues. |
 | [Jetson Nano 4GB](https://www.amazon.com/Jetson-Development-Official-Robotics-Yahboom/dp/B0BNQDV3FR) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201), [this](https://www.imrbatteries.com/imren-18650-3500mah-battery/) battery, and [this](https://www.amazon.com/gp/product/B003MQO96U) cable to power the UPS, to prevent any possible voltage issues. |
 | [Orange Pi 5 Plus](https://www.amazon.com/gp/product/B0C9LHGCLZ) | A new, tested board. | Starting to be used by many. |
 
