@@ -9,9 +9,9 @@ Boards
 
 | Board | Notes | Extra |
 |------------|-------|-----------|
-| [Jetson Nano 2GB](https://www.amazon.com/Developer-Without-Learning-Development-Platform/dp/B0BYJMHMRB) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201). |
-| [Jetson Nano 4GB](https://www.amazon.com/Jetson-Development-Official-Robotics-Yahboom/dp/B0BNQDV3FR) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201). |
-| [Orange Pi 5 Plus](https://www.amazon.com/gp/product/B0C9LHGCLZ) | A new, tested board. | Marlow & BVK2 |
+| [Jetson Nano 2GB](https://www.amazon.com/Developer-Without-Learning-Development-Platform/dp/B0BYJMHMRB) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201) and [this](https://www.imrbatteries.com/imren-18650-3500mah-battery/) battery for it. |
+| [Jetson Nano 4GB](https://www.amazon.com/Jetson-Development-Official-Robotics-Yahboom/dp/B0BNQDV3FR) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201) and [this](https://www.imrbatteries.com/imren-18650-3500mah-battery/) battery for it. |
+| [Orange Pi 5 Plus](https://www.amazon.com/gp/product/B0C9LHGCLZ) | A new, tested board. | Starting to be used by many. |
 
 Power banks
 -----------
