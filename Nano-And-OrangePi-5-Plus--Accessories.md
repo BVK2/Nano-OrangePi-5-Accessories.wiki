@@ -19,9 +19,9 @@ Power Cables
 
 | Power cable | Connector types | Notes | Tested by |
 |-------------|-----------------|-------|-----------|
-| [Anker USB C Cable, PowerLine+ USB-C to USB 3.0 cable 3FT](https://www.amazon.com/gp/product/B01GN0M6NE) | USB-A to USB-C  | Used with Jetson Nano 2GB | BVK2 |
+| [Anker USB C Cable, PowerLine+ USB-C to USB 3.0 cable 3FT](https://www.amazon.com/gp/product/B01GN0M6NE) | USB-A to USB-C  | Nano 2GB / OP5+. | BVK2 |
 | GoPro Genuine cable | USB-A to USB-C | About 55 cm long. Ships with GoPro cameras and battery chargers, but it doesn't seem to be sold officially on its own. Solid choice for powering a 2GB Jetson Nano from an USB-A port. Update: newer GoPro products may be shipping with different, thinner gauge cables which are unsuitable for powering a Jetson Nano. The good model has a blue plastic insert in the connector, the bad one has a white one. | rationalirl |
-| [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | For Jetson Nano 2GB. About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
+| [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
 
 
 Capture Card
@@ -51,14 +51,14 @@ Routers
 ------
 | Device | Notes | Tested by |
 |--------|-------|-----------|
-| [GL.iNet Puli (GL-XE300)](https://www.amazon.com/GL-XE300-Industrial-T-Mobile-Supported-EC25-AFFA/dp/B08PYQL3V2) | Up to 4G LTE, works well with RJ45 connection. Also supports WiFi, but WiFi issue with the GL-MT300N-V2 not tested (My nano has no wifi module). WiFi seems stable on mobile phone. Has built-in 5,000 mAH battery and charges by USB-C. Take note of radio module when purchasing! | TANKER_06 |
+| [GL.iNet Puli (GL-XE300)](https://www.amazon.com/GL-XE300-Industrial-T-Mobile-Supported-EC25-AFFA/dp/B08PYQL3V2) | Up to 4G LTE, works well with RJ45 connection. Also supports Wi-Fi, but Wi-Fi issue with the GL-MT300N-V2 not tested (My nano has no Wi-Fi module). Wi-Fi seems stable on mobile phone. Has built-in 5,000 mAH battery and charges by USB-C. Take note of radio module when purchasing! | TANKER_06 |
 
-Wifi Adapters & USB dongles
+Wi-Fi Adapters & USB Dongles
 -------
 | Device | Notes | Platform | Tested by |
 |--------|-------|----------|-----------|
-| [LINCUKOO mini 802.11AC](http://en.techinfodepot.shoutwiki.com/wiki/Haoliyuan_LINCUKOO) | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | Jetson Nano, RK3588 | rationalirl, BVK2, Marlow |
-| [EDIMax 7811Un v1](https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/in/wireless_adapters_n150/ew-7811un/) | Works out of the box, can be configured in AP mode if needed | Jetson Nano | baldpope |
+| [LINCUKOO mini 802.11AC](http://en.techinfodepot.shoutwiki.com/wiki/Haoliyuan_LINCUKOO) | Included with one variant of the NVIDIA Jetson 2GB kit. I've used it extensively in client mode with good reliability. Supports AP mode, but I haven't tested it much. Note that there seems to be a driver bug preventing more than one of this model to be used at the same time, if multiple dongles are plugged in, usually only one of them will actually be able to transfer data. | Nano, OP5+ | rationalirl, BVK2, Marlow |
+| [EDIMax 7811Un v1](https://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/in/wireless_adapters_n150/ew-7811un/) | Works out of the box, can be configured in AP mode if needed | Nano, OP5+ | baldpope |
 | [EDIMax 7811Un v**2**](https://www.amazon.com/dp/B08F2ZNC6J) | Works out-of-the-box. Using 2GB Nano. NOTE 3/8/23: After a week of using this, for some reason, when connected to my phone hotspot, it randomly goes out a lot more than I would like and will be extremely low bitrate, so you have to disconnect the WiFi by going to the WiFi section in BelaUI and tapping on the yellow icon, then re-connect to it. | Jetson Nano | BVK2 |
 | [EDIMax 7811UAC AC600](https://www.amazon.de/gp/product/B00JML3S66/ref=ppx_yo_dt_b_asin_title_o04_s05?ie=UTF8&th=1) | Works out of the box, can be configured in AP mode if needed. Comes with high-gain antenna and extra cable to mount it further away from electronics | Jetson Nano | sir-electric |
 | [Comfast MT7612U 1200M](https://www.aliexpress.com/item/1005003478339597.html) | MT7612U chipset, USB 3.0, Works out of the box. Comes with built in high-gain antenna | RK3588 | TobbyTravel |
@@ -69,7 +69,7 @@ Powered USB Hubs
 ------
 | Device | Notes | Tested by |
 |--------|-------|-----------|
-| [iDsonix USB 3.0 Hub, 4-Port 5V / 2A Powered](https://www.amazon.com/gp/product/B08JGPZZJ3/) | Tested with Jetson Nano 2GB, with 4 connections, works well using the RTMP pipeline, and 500mW modems. Note by MeatSnack, "Will not power Elgato 4k camlink." | Jaystreazy, MeatSnack, Marlow, monkeybananas, BVK2 |
+| [iDsonix USB 3.0 Hub, 4-Port 5V / 2A Powered](https://www.amazon.com/gp/product/B08JGPZZJ3/) | 4 connections, works well using the RTMP pipeline, and 500mW modems. Note by MeatSnack, "Will not power Elgato 4k camlink." | Jaystreazy, MeatSnack, Marlow, monkeybananas, BVK2 |
 | [iDsonix USB 3.0 Hub, 7-Port 5V / 3A Powered](https://www.amazon.com/iDsonix-Powered-HighSpeed-Transmission-Splitter/dp/B08HSY4FDG) | Tested with Jetson Nano 2gb and 4gb with 4 modems and 2 wifi dongles. | TicanUK |
 | [UGREEN USB HUB 3.0 Hub, 4-port 5v Powered](https://www.aliexpress.com/item/1005001643154381.html) | Tested with OP5+ running 2x phones. 25cm cable.   USB-C power input| TobbyTravel |
 
