@@ -29,9 +29,8 @@ Power Cables
 | Power cable | Connector types | Notes | Tested by |
 |-------------|-----------------|-------|-----------|
 | [Anker USB C Cable, PowerLine+ USB-C to USB 3.0 cable 3FT](https://www.amazon.com/gp/product/B01GN0M6NE) | USB-A to USB-C  | Nano 2GB / OP5+. | BVK2 |
-| GoPro Genuine cable | USB-A to USB-C | About 55 cm long. Ships with GoPro cameras and battery chargers, but it doesn't seem to be sold officially on its own. Solid choice for powering a 2GB Jetson Nano from an USB-A port. Update: newer GoPro products may be shipping with different, thinner gauge cables which are unsuitable for powering a Jetson Nano. The good model has a blue plastic insert in the connector, the bad one has a white one. | rationalirl |
 | [iSOUL USB C Cable [15cm]](https://www.amazon.co.uk/gp/product/B083TYKKFN/) | USB-A to USB-C | About 0.1V less voltage drop compared to the GoPro cable under heavier load | rationalirl |
-
+| GoPro Genuine cable | USB-A to USB-C | About 55 cm long. Ships with GoPro cameras and battery chargers, but it doesn't seem to be sold officially on its own. Solid choice for powering a 2GB Jetson Nano from an USB-A port. Update: newer GoPro products may be shipping with different, thinner gauge cables which are unsuitable for powering a Jetson Nano. The good model has a blue plastic insert in the connector, the bad one has a white one. | rationalirl |
 
 Capture Card
 -------------
