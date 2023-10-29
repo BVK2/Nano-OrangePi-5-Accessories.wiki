@@ -1,4 +1,4 @@
-Revamped list of accessories that work with the Jetson Nano and/or OrangePi 5+ boards, mainly for use with the Belabox system at [https://belabox.net/](https://belabox.net/). This is a revamped version of [this](https://github.com/BELABOX/tutorial/wiki/Peripherals%2C-accessories-and-power-banks).
+Revamped list of accessories that work with the Jetson Nano and/or OrangePi 5+ boards, mainly for use with the Belabox system at [https://belabox.net/](https://belabox.net/). This page is a revamped version of [this](https://github.com/BELABOX/tutorial/wiki/Peripherals%2C-accessories-and-power-banks).
 
 **Make sure you hyperlink ANYthing that you add.**
 
