@@ -7,11 +7,11 @@ Revamped list of accessories that work with the Jetson Nano and/or OrangePi 5+ b
 Boards
 -----------
 
-| Board | Notes |
+| Board | Notes | Extra |
 |------------|-------|-----------|
-| [Jetson Nano 2GB](https://www.amazon.com/Developer-Without-Learning-Development-Platform/dp/B0BYJMHMRB) | Tried and true. Where it all began. |
-| [Jetson Nano 4GB](https://www.amazon.com/Jetson-Development-Official-Robotics-Yahboom/dp/B0BNQDV3FR) | Tried and true. Where it all began. |
-| [Orange Pi 5 Plus](https://www.amazon.com/gp/product/B0C9LHGCLZ) | A new, tested board. |
+| [Jetson Nano 2GB](https://www.amazon.com/Developer-Without-Learning-Development-Platform/dp/B0BYJMHMRB) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201). |
+| [Jetson Nano 4GB](https://www.amazon.com/Jetson-Development-Official-Robotics-Yahboom/dp/B0BNQDV3FR) | Tried and true. Where it all began. | Recommend buying a UPS [here](https://geekworm.com/products/t201). |
+| [Orange Pi 5 Plus](https://www.amazon.com/gp/product/B0C9LHGCLZ) | A new, tested board. | Marlow & BVK2 |
 
 Power banks
 -----------
